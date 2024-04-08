@@ -19,5 +19,5 @@ Secondly, the tutorial aims to build a more complicated game than its Godot 3 co
 
 Every chapter focuses on a specific field and can be read in any order. However, if you find them confusing or even daunting, fear not this night. Dark Knight is coming!
 
-Source code is categorized by tags. For example, `c01a` refers to Chapter 1, Part A, and `c01` is the last commit of Chapter 1. The game is built with Godot `4.2.1`. I also use VSCode and godot-tools (`geequlim.godot-tools`) plugin for development.
+Source code is categorized by tags. For example, `c1a` refers to Chapter 1, Part A, and `c1` is the last commit of Chapter 1. The game is built with Godot `4.2.1`. I also use VSCode and godot-tools (`geequlim.godot-tools`) plugin for development.
 
