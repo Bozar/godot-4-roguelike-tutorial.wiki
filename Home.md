@@ -24,6 +24,7 @@ Source code is categorized by tags.
 * `0`: The last commit of Chapter 0.
 * `1a`: Chapter 1, Part A.
 * `2c1`: Chapter 2, Part C, Section 1.
+* `fix/3d2/1`: The first bug fix for Chapter 3, Part D, Section 2.
 
 The game is built with Godot `4.2.1`. I also use VSCode and godot-tools (`geequlim.godot-tools`) plugin for development.
 
