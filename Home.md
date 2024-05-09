@@ -1,6 +1,6 @@
 # Godot 4 Roguelike Tutorial
 
-This tutorial shows how to build a single player, turn based Roguelike game with Godot 4 engine and GDScript. You can find source code on [GitHub](https://github.com/Bozar/godot-4-roguelike-tutorial). The finished game is available on [GitHub release page](https://github.com/Bozar/godot-4-roguelike-tutorial/releases) or [itch.io page](https://bozar.itch.io/godot-4-roguelike-tutorial). It is a successor to my [Godot 3 tutorial](https://github.com/Bozar/GodotRoguelikeTutorial/wiki) with two differences.
+This tutorial shows how to build a single player, turn based Roguelike game with Godot 4 engine and GDScript. You can find source code on [GitHub](https://github.com/Bozar/godot-4-roguelike-tutorial). The finished game is available on [GitHub release page](https://github.com/Bozar/godot-4-roguelike-tutorial/releases) or [itch.io page](https://bozar.itch.io/godot-4-roguelike-tutorial). There is also a [demo video](https://youtu.be/kccooZw6gTY) on Youtube. It is a successor to my [Godot 3 tutorial](https://github.com/Bozar/GodotRoguelikeTutorial/wiki) with two differences.
 
 Firstly, most part of the tutorial is about writing scripts for a Roguelike game, rather than teaching GDScript grammar or engine usage. I assume that you know the basics of Godot 4 engine and are quite familiar with traditional Roguelike games.
 
@@ -16,6 +16,7 @@ Secondly, the tutorial aims to build a more complicated game than its Godot 3 co
 * [Chapter 07](c07): Manage game progress: win, lose & spawn NPCs.
 * [Chapter 08](c08): Generate a dungeon from prefabs.
 * [Chapter 09](c09): Add wizard keys and menus (help & settings). Export the game.
+* [Appendix A](aa): Provide an overview of folder structure and scene tree.
 
 Every chapter focuses on a specific field and can be read in any order. However, if you find them confusing or even daunting, fear not this night. Dark Knight is coming!
 
