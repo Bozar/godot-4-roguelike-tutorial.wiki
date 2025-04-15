@@ -17,6 +17,7 @@ Secondly, the tutorial aims to build a more complicated game than its Godot 3 co
 * [Chapter 08](c08): Generate a dungeon from prefabs.
 * [Chapter 09](c09): Add wizard keys and menus (help & settings). Export the game.
 * [Appendix A](aa): Provide an overview of folder structure and scene tree.
+* [Appendix B](ab): Turn off font ligature in Godot game (not the editor).
 
 Every chapter focuses on a specific field and can be read in any order. However, if you find them confusing or even daunting, fear not this night. Dark Knight is coming!
 
